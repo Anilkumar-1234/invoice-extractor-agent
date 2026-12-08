@@ -1,0 +1,6 @@
+id,filename,vendor_name,invoice_date,total_amount,tax_amount,initial_status,review_reason,assigned_to,next_action
+1,samples_01-clean.pdf,ASHA OFFICE SUPPLIES,2026-12-01,1180.0,180,AUTO_PROCESSED,,,
+2,04-missing-total.pdf,ASHA OFFICE SUPPLIES,2026-12-01,,180,NEEDS_HUMAN_REVIEW,Total amount is missing,Senior accountant,Grand total is blank on the original. Request a corrected invoice from the vendor.
+3,05-future-date.pdf,ASHA OFFICE SUPPLIES,2026-12-09,1180.0,180,NEEDS_HUMAN_REVIEW,Invoice date is in the future,,
+4,02-messy-layout.pdf,LOTUS PAPER SUPPLIES,2026-12-02,2360.0,360,AUTO_PROCESSED,,,
+5,03-scanned.png,METRO OFFICE MART,2026-12-03,590.0,90,AUTO_PROCESSED,,,
